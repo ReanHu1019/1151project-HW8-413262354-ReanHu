@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement; // 用到 LoadScene() 時必須加上這行
+using UnityEngine.SceneManagement; //LoadScene()
 
 public class ClearDirector : MonoBehaviour
 {
