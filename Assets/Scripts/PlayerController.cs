@@ -1,15 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement; // 用到 LoadScene() 時必須加上這行
+using UnityEngine.SceneManagement; //LoadScene()
 
 public class PlayerController : MonoBehaviour
 {
     Rigidbody2D rigid2D;
     Animator animator;
-    float jumpForce = 550.0f;   // 跳躍力道（講義 List6-1）
-    float walkForce = 30.0f;    // 左右移動力道
-    float maxWalkSpeed = 2.0f;  // 最大走路速度
+    float jumpForce = 550.0f;
+    float walkForce = 30.0f;
+    float maxWalkSpeed = 2.0f;
     bool isGrounded = false;    // 是否站在雲上
 
     void Start()
@@ -21,9 +21,6 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        // 跳躍：按 Space 且腳踩在雲上才能跳（防止空中連跳，講義 9-10-6）
-        // 講義原本用 velocity.y == 0 判斷，但站在雲上時 y 速度常常有極小的誤差，
-        // 不會剛好等於 0，導致按了跳不起來，所以改用「腳底有沒有碰到東西」來判斷
         if (Input.GetKeyDown(KeyCode.Space) && this.isGrounded)
         {
             this.rigid2D.AddForce(transform.up * this.jumpForce);
