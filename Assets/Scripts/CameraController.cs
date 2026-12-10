@@ -1,3 +1,5 @@
+//讓鏡頭跟著角色
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
