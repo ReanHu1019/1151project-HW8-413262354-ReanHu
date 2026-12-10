@@ -8,7 +8,6 @@ public class CameraController : MonoBehaviour
 
     void Start()
     {
-        // 名稱要和 Hierarchy 裡的角色物件名稱一致
         this.player = GameObject.Find("duck_duckling");
     }
 
