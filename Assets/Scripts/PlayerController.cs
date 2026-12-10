@@ -1,3 +1,5 @@
+//player設定
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
